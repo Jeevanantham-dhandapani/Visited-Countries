@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.main-bg-container {
+  min-height: 100vh;
+  max-height: 100%;
+  background-color: #161624;
+  padding: 30px;
+  color: white;
+}
+.main-heading {
+  font-family: 'Roboto';
+  color: #ffffff;
+  font-size: 38px;
+}
+.countries-list-content {
+  width: 100%;
+  margin: 0px;
+  padding: 0px;
+  height: 40vh;
+  border: 0.1px solid #334155;
+  border-radius: 5px;
+  overflow-y: scroll;
+}
+.countries-list-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px;
+  background-color: #1f1f2f;
+  list-style: none;
+  border: 0.1px solid #334155;
+}
+.country-name {
+  font-family: 'Roboto';
+  color: #f1f5f9;
+}
+.visited-text {
+  font-family: 'Roboto';
+  color: #94a3b8;
+}
+.visited-button {
+  background-color: #3b82f6;
+  border: none;
+  outline: none;
+  width: 80px;
+  height: 30px;
+  border-radius: 5px;
+  font-family: 'Roboto';
+  color: #ffffff;
+  cursor: pointer;
+}
+.bottom-container {
+  height: 20vh;
+}
+.visited-countries-list-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 0px;
+  width: 100%;
+}
+.visited-countries-list-card {
+  list-style: none;
+  padding: 0;
+}
+.visited-thumbnail {
+  width: 300px;
+  height: 150px;
+  margin-bottom: 0px;
+  padding: 0;
+  object-fit: cover;
+  display: block;
+}
+.name-remove-btn {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1f1f2f;
+  margin-top: 0;
+  padding: 5px;
+}
+.visited-country-name {
+  color: #f1f5f9;
+  font-family: 'Roboto';
+}
+.remove-btn {
+  background-color: transparent;
+  font-family: 'Roboto';
+  color: #ffffff;
+  border: 1px solid #f8fafc;
+  border-radius: 5px;
+  padding: 5px;
+  outline: none;
+  cursor: pointer;
+}
+.no-visited-card{
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  color: #cbd5e1;
+  font-family: 'Robot';
+}
